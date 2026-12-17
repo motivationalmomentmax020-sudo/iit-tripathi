@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://motivationalmomentmax020-sudo.github.io/iit-tripathi/sitemap.xml
